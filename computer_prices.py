@@ -78,6 +78,3 @@ def main():
     score = r2_score( test_ys, predicted_ys )
     print( score )
 
-
-if __name__ == "__main__":
-    main()
