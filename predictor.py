@@ -1,4 +1,4 @@
-# Computer Prices 2025
+# Computer Prices 2025 - https://www.kaggle.com/competitions/computer-prices-2025/overview
 # Predict the price of a laptop/desktop from its specs.
 
 import pandas as pd
